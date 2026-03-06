@@ -1,0 +1,26 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="40" fill="#0B0B0B"/>
+  <rect x="28" y="28" width="1544" height="844" rx="28" fill="url(#paint0_linear)" fill-opacity="0.28" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="118" y="118" width="444" height="116" rx="22" fill="#101218" fill-opacity="0.82" stroke="rgba(255,255,255,0.12)"/>
+  <text x="156" y="170" fill="#FFFFFF" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="30" font-weight="700">Music Rental Platform</text>
+  <text x="156" y="208" fill="#A2AABA" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="20">Catalog-first storefront with high-intent rental enquiries</text>
+  <circle cx="1320" cy="204" r="178" fill="#1A8CFF" fill-opacity="0.15"/>
+  <rect x="136" y="326" width="402" height="446" rx="32" fill="#101319" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="574" y="326" width="402" height="446" rx="32" fill="#101319" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="1012" y="326" width="452" height="446" rx="32" fill="#101319" stroke="rgba(255,255,255,0.12)"/>
+  <path d="M270 650V432C270 405.49 291.49 384 318 384H358C384.51 384 406 405.49 406 432V650" stroke="#F8FCFF" stroke-opacity="0.84" stroke-width="10" stroke-linecap="round"/>
+  <path d="M706 650V430C706 403.49 727.49 382 754 382H794C820.51 382 842 403.49 842 430V650" stroke="#1A8CFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1118 420H1362" stroke="#F8FCFF" stroke-opacity="0.7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1118 484H1326" stroke="#1A8CFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1118 548H1286" stroke="#F8FCFF" stroke-opacity="0.5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1118 612H1240" stroke="#1A8CFF" stroke-width="8" stroke-linecap="round"/>
+  <rect x="118" y="710" width="1346" height="94" rx="24" fill="#101218" fill-opacity="0.84" stroke="rgba(255,255,255,0.12)"/>
+  <text x="160" y="766" fill="#FFFFFF" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="26" font-weight="600">Useful for equipment rentals, event inventory, vehicles, and niche catalogs</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="136" y1="88" x2="1420" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A2B"/>
+      <stop offset="0.48" stop-color="#0C0C0E"/>
+      <stop offset="1" stop-color="#101825"/>
+    </linearGradient>
+  </defs>
+</svg>

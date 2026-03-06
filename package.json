@@ -1,0 +1,23 @@
+{
+  "name": "websitebuilderindarjeeling",
+  "version": "1.0.0",
+  "description": "Static portfolio site for websitebuilderindarjeeling with Tailwind CSS and Supabase lead capture.",
+  "main": "script.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./assets/tailwind.css -o ./assets/styles.css --minify",
+    "dev:css": "tailwindcss -i ./assets/tailwind.css -o ./assets/styles.css --watch"
+  },
+  "keywords": [
+    "tailwindcss",
+    "supabase",
+    "vercel",
+    "static-site"
+  ],
+  "author": "Codex",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "tailwindcss": "^4.2.1"
+  }
+}

@@ -1,0 +1,20 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="40" fill="#0B0B0B"/>
+  <rect x="28" y="28" width="1544" height="844" rx="28" fill="url(#paint0_linear)" fill-opacity="0.24" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="1310" cy="220" r="186" fill="#1A8CFF" fill-opacity="0.15"/>
+  <circle cx="1190" cy="244" r="104" fill="#9CD8FF" fill-opacity="0.08"/>
+  <path d="M185 603L440 368L642 558L884 264L1184 622" stroke="#D8E9FF" stroke-opacity="0.9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137 674L368 517L621 674L856 436L1094 674L1330 512L1460 624" stroke="#1A8CFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="132" y="122" width="380" height="92" rx="20" fill="#0F1118" fill-opacity="0.78" stroke="rgba(255,255,255,0.12)"/>
+  <text x="164" y="162" fill="#FFFFFF" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="28" font-weight="700">Homestay Website Concept</text>
+  <text x="164" y="197" fill="#A2AABA" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="20">Mountain-led visual identity with direct enquiry focus</text>
+  <rect x="132" y="704" width="1336" height="96" rx="24" fill="#0F1118" fill-opacity="0.84" stroke="rgba(255,255,255,0.12)"/>
+  <text x="174" y="763" fill="#FFFFFF" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="26" font-weight="600">Views, availability cues, room storytelling, WhatsApp booking prompt</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="210" y1="80" x2="1414" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#162036"/>
+      <stop offset="0.55" stop-color="#101114"/>
+      <stop offset="1" stop-color="#0D1521"/>
+    </linearGradient>
+  </defs>
+</svg>
